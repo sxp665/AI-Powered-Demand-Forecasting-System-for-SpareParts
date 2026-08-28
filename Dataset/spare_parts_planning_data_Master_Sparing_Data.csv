@@ -1,0 +1,189 @@
+order_date,value,Location_ID,Customer_Name,Parent_Product,Part_Description,MPN_Part_Number,Category,Criticality,Unit_Cost_USD,Installed_Base_Qty,Historical_Failure_Rate_Annual,Supplier_Lead_Time_Days,Current_Inventory_On_Hand,Historical_Demand_Past_30D,Reorder_Point_Threshold
+18-08-2026 13:46,3,Warehouse-US-East,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,67,0.0197,3,6,2,3
+18-08-2026 14:46,3,Warehouse-US-East,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,32,0.0638,14,2,2,3
+18-08-2026 15:46,2,Warehouse-US-East,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,69,0.0117,14,4,1,2
+18-08-2026 16:46,5,Warehouse-US-East,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,149,0.033,7,7,4,5
+18-08-2026 17:46,5,Warehouse-US-East,Alpha Cloud Corp,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,81,0.0702,3,7,4,5
+18-08-2026 18:46,2,Warehouse-US-East,Alpha Cloud Corp,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,33,0.0132,7,4,1,2
+18-08-2026 19:46,8,Warehouse-US-East,Alpha Cloud Corp,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,147,0.0332,2,10,6,8
+18-08-2026 20:46,3,Warehouse-US-East,Alpha Cloud Corp,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,85,0.0185,14,3,2,3
+18-08-2026 21:46,2,Warehouse-US-East,Alpha Cloud Corp,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,27,0.0132,2,2,1,2
+18-08-2026 22:46,7,Warehouse-US-East,Alpha Cloud Corp,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,81,0.0577,7,8,5,7
+18-08-2026 23:46,3,Warehouse-US-East,Alpha Cloud Corp,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,100,0.0162,3,6,2,3
+19-08-2026 00:46,3,Warehouse-US-East,Beta Banking Group,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,51,0.0257,7,6,2,3
+19-08-2026 01:46,4,Warehouse-US-East,Beta Banking Group,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,66,0.0365,5,6,3,4
+19-08-2026 02:46,2,Warehouse-US-East,Beta Banking Group,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,18,0.0453,5,3,1,2
+19-08-2026 03:46,2,Warehouse-US-East,Beta Banking Group,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,90,0.0089,3,4,1,2
+19-08-2026 04:46,2,Warehouse-US-East,Beta Banking Group,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,73,0.0134,14,3,1,2
+19-08-2026 05:46,8,Warehouse-US-East,Beta Banking Group,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,112,0.0762,5,14,6,8
+19-08-2026 06:46,8,Warehouse-US-East,Beta Banking Group,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,136,0.0425,2,11,6,8
+19-08-2026 07:46,3,Warehouse-US-East,Beta Banking Group,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,108,0.0122,7,4,2,3
+19-08-2026 08:46,2,Warehouse-US-East,Beta Banking Group,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,12,0.0142,2,3,1,2
+19-08-2026 09:46,3,Warehouse-US-East,Beta Banking Group,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,97,0.0221,2,2,2,3
+19-08-2026 10:46,4,Warehouse-US-East,Beta Banking Group,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,77,0.0348,14,5,3,4
+19-08-2026 11:46,7,Warehouse-US-East,Beta Banking Group,NetApp FAS8700,Fan Assembly FAS8700,X-5302A,Fan,Low,75,105,0.052,3,11,5,7
+19-08-2026 12:46,2,Warehouse-US-East,Beta Banking Group,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,10,0.0177,14,2,1,2
+19-08-2026 13:46,4,Warehouse-US-East,Beta Banking Group,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,88,0.0514,3,6,3,4
+19-08-2026 14:46,2,Warehouse-US-East,Beta Banking Group,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,31,0.0239,7,4,1,2
+19-08-2026 15:46,2,Warehouse-US-East,Gamma Telco Systems,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,131,0.009,14,4,1,2
+19-08-2026 16:46,7,Warehouse-US-East,Gamma Telco Systems,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,118,0.0317,3,11,5,7
+19-08-2026 17:46,10,Warehouse-US-East,Gamma Telco Systems,HPE Alletra 9000 Storage,Storage Enclosure Fan,Q9H79A,Fan,Low,80,105,0.0658,7,11,8,10
+19-08-2026 18:46,2,Warehouse-US-East,Gamma Telco Systems,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,67,0.0123,2,2,1,2
+19-08-2026 19:46,3,Warehouse-US-East,Gamma Telco Systems,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,68,0.0132,2,4,2,3
+19-08-2026 20:46,5,Warehouse-US-East,Gamma Telco Systems,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,141,0.0354,3,8,4,5
+19-08-2026 21:46,2,Warehouse-US-East,Gamma Telco Systems,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,43,0.0125,14,3,1,2
+19-08-2026 22:46,3,Warehouse-US-East,Gamma Telco Systems,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,114,0.0255,3,5,2,3
+19-08-2026 23:46,2,Warehouse-US-East,Gamma Telco Systems,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,35,0.0231,2,2,1,2
+20-08-2026 00:46,3,Warehouse-US-East,Gamma Telco Systems,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,73,0.0241,3,4,2,3
+20-08-2026 01:46,4,Warehouse-US-East,Gamma Telco Systems,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,56,0.0476,5,6,3,4
+20-08-2026 02:46,2,Warehouse-US-East,Delta Retailers,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,33,0.017,3,2,1,2
+20-08-2026 03:46,5,Warehouse-US-East,Delta Retailers,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,112,0.0571,2,5,4,5
+20-08-2026 04:46,3,Warehouse-US-East,Delta Retailers,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,77,0.0306,7,6,2,3
+20-08-2026 05:46,7,Warehouse-US-East,Delta Retailers,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,65,0.0689,2,10,5,7
+20-08-2026 06:46,4,Warehouse-US-East,Delta Retailers,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,90,0.0419,2,7,3,4
+20-08-2026 07:46,4,Warehouse-US-East,Delta Retailers,HPE Alletra 9000 Storage,Storage Enclosure Fan,Q9H79A,Fan,Low,80,50,0.049,2,3,3,4
+20-08-2026 08:46,2,Warehouse-US-East,Delta Retailers,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,27,0.0188,14,3,1,2
+20-08-2026 09:46,2,Warehouse-US-East,Delta Retailers,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,20,0.0112,14,4,1,2
+20-08-2026 10:46,4,Warehouse-US-East,Delta Retailers,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,143,0.017,5,6,3,4
+20-08-2026 11:46,2,Warehouse-US-East,Delta Retailers,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,43,0.0191,5,2,1,2
+20-08-2026 12:46,2,Warehouse-US-East,Delta Retailers,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,12,0.0191,7,2,1,2
+20-08-2026 13:46,3,Warehouse-US-East,Delta Retailers,NetApp FAS8700,Fan Assembly FAS8700,X-5302A,Fan,Low,75,28,0.059,14,4,2,3
+20-08-2026 14:46,2,Warehouse-US-West,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,82,0.0089,3,3,1,2
+20-08-2026 15:46,13,Warehouse-US-West,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,145,0.0642,2,17,10,13
+20-08-2026 16:46,2,Warehouse-US-West,Alpha Cloud Corp,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,39,0.0178,2,2,1,2
+20-08-2026 17:46,7,Warehouse-US-West,Alpha Cloud Corp,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,63,0.1016,5,9,5,7
+20-08-2026 18:46,3,Warehouse-US-West,Alpha Cloud Corp,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,118,0.0249,5,3,2,3
+20-08-2026 19:46,3,Warehouse-US-West,Alpha Cloud Corp,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,77,0.0132,3,4,2,3
+20-08-2026 20:46,2,Warehouse-US-West,Alpha Cloud Corp,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,12,0.0504,2,2,1,2
+20-08-2026 21:46,4,Warehouse-US-West,Alpha Cloud Corp,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,149,0.0127,2,5,3,4
+20-08-2026 22:46,4,Warehouse-US-West,Alpha Cloud Corp,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,103,0.018,2,4,3,4
+20-08-2026 23:46,3,Warehouse-US-West,Alpha Cloud Corp,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,36,0.0411,5,5,2,3
+21-08-2026 00:46,2,Warehouse-US-West,Alpha Cloud Corp,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,49,0.0173,3,2,1,2
+21-08-2026 01:46,3,Warehouse-US-West,Beta Banking Group,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,115,0.0199,3,4,2,3
+21-08-2026 02:46,8,Warehouse-US-West,Beta Banking Group,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,107,0.0468,2,8,6,8
+21-08-2026 03:46,3,Warehouse-US-West,Beta Banking Group,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,99,0.0121,5,4,2,3
+21-08-2026 04:46,3,Warehouse-US-West,Beta Banking Group,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,94,0.0147,5,5,2,3
+21-08-2026 05:46,8,Warehouse-US-West,Beta Banking Group,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,99,0.0752,14,14,6,8
+21-08-2026 06:46,4,Warehouse-US-West,Beta Banking Group,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,55,0.0429,14,4,3,4
+21-08-2026 07:46,4,Warehouse-US-West,Beta Banking Group,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,121,0.0174,5,6,3,4
+21-08-2026 08:46,3,Warehouse-US-West,Beta Banking Group,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,140,0.0144,2,4,2,3
+21-08-2026 09:46,4,Warehouse-US-West,Beta Banking Group,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,143,0.0151,14,8,3,4
+21-08-2026 10:46,5,Warehouse-US-West,Beta Banking Group,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,60,0.0647,5,9,4,5
+21-08-2026 11:46,7,Warehouse-US-West,Gamma Telco Systems,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,139,0.0356,5,8,5,7
+21-08-2026 12:46,4,Warehouse-US-West,Gamma Telco Systems,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,85,0.045,14,5,3,4
+21-08-2026 13:46,2,Warehouse-US-West,Gamma Telco Systems,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,54,0.0161,14,2,1,2
+21-08-2026 14:46,2,Warehouse-US-West,Gamma Telco Systems,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,87,0.0121,5,4,1,2
+21-08-2026 15:46,5,Warehouse-US-West,Gamma Telco Systems,HPE Alletra 9000 Storage,Storage Enclosure Fan,Q9H79A,Fan,Low,80,64,0.0692,14,10,4,5
+21-08-2026 16:46,2,Warehouse-US-West,Gamma Telco Systems,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,53,0.0175,2,4,1,2
+21-08-2026 17:46,13,Warehouse-US-West,Gamma Telco Systems,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,95,0.0949,2,20,10,13
+21-08-2026 18:46,5,Warehouse-US-West,Gamma Telco Systems,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,89,0.0335,3,4,4,5
+21-08-2026 19:46,2,Warehouse-US-West,Gamma Telco Systems,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,28,0.0196,7,2,1,2
+21-08-2026 20:46,3,Warehouse-US-West,Gamma Telco Systems,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,108,0.0129,7,4,2,3
+21-08-2026 21:46,7,Warehouse-US-West,Gamma Telco Systems,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,66,0.0616,3,10,5,7
+21-08-2026 22:46,2,Warehouse-US-West,Gamma Telco Systems,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,22,0.0222,14,3,1,2
+21-08-2026 23:46,9,Warehouse-US-West,Delta Retailers,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,145,0.0483,14,15,7,9
+22-08-2026 00:46,5,Warehouse-US-West,Delta Retailers,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,139,0.025,7,6,4,5
+22-08-2026 01:46,8,Warehouse-US-West,Delta Retailers,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,80,0.0764,14,8,6,8
+22-08-2026 02:46,2,Warehouse-US-West,Delta Retailers,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,29,0.0144,5,4,1,2
+22-08-2026 03:46,3,Warehouse-US-West,Delta Retailers,HPE Alletra 9000 Storage,Storage Enclosure Fan,Q9H79A,Fan,Low,80,30,0.0699,3,3,2,3
+22-08-2026 04:46,4,Warehouse-US-West,Delta Retailers,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,64,0.0448,2,5,3,4
+22-08-2026 05:46,9,Warehouse-US-West,Delta Retailers,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,109,0.0497,14,8,7,9
+22-08-2026 06:46,3,Warehouse-US-West,Delta Retailers,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,107,0.0207,7,4,2,3
+22-08-2026 07:46,3,Warehouse-US-West,Delta Retailers,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,117,0.0103,14,5,2,3
+22-08-2026 08:46,3,Warehouse-US-West,Delta Retailers,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,79,0.0208,7,5,2,3
+22-08-2026 09:46,10,Warehouse-US-West,Delta Retailers,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,113,0.059,3,18,8,10
+22-08-2026 10:46,4,Warehouse-EU-Central,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,119,0.0216,3,5,3,4
+22-08-2026 11:46,2,Warehouse-EU-Central,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,107,0.0119,5,3,1,2
+22-08-2026 12:46,4,Warehouse-EU-Central,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,81,0.0523,7,3,3,4
+22-08-2026 13:46,8,Warehouse-EU-Central,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,148,0.0318,2,10,6,8
+22-08-2026 14:46,5,Warehouse-EU-Central,Alpha Cloud Corp,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,73,0.0406,3,7,4,5
+22-08-2026 15:46,4,Warehouse-EU-Central,Alpha Cloud Corp,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,42,0.065,7,5,3,4
+22-08-2026 16:46,2,Warehouse-EU-Central,Alpha Cloud Corp,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,39,0.0128,3,1,1,2
+22-08-2026 17:46,2,Warehouse-EU-Central,Alpha Cloud Corp,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,89,0.0098,14,3,1,2
+22-08-2026 18:46,4,Warehouse-EU-Central,Alpha Cloud Corp,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,60,0.0447,2,6,3,4
+22-08-2026 19:46,4,Warehouse-EU-Central,Alpha Cloud Corp,NetApp FAS8700,Fan Assembly FAS8700,X-5302A,Fan,Low,75,40,0.0526,14,5,3,4
+22-08-2026 20:46,3,Warehouse-EU-Central,Alpha Cloud Corp,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,104,0.019,2,4,2,3
+22-08-2026 21:46,4,Warehouse-EU-Central,Beta Banking Group,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,127,0.0251,3,8,3,4
+22-08-2026 22:46,2,Warehouse-EU-Central,Beta Banking Group,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,79,0.0092,14,3,1,2
+22-08-2026 23:46,7,Warehouse-EU-Central,Beta Banking Group,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,129,0.0302,7,9,5,7
+23-08-2026 00:46,9,Warehouse-EU-Central,Beta Banking Group,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,125,0.0471,3,13,7,9
+23-08-2026 01:46,2,Warehouse-EU-Central,Beta Banking Group,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,107,0.0137,5,2,1,2
+23-08-2026 02:46,3,Warehouse-EU-Central,Beta Banking Group,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,97,0.0101,5,5,2,3
+23-08-2026 03:46,2,Warehouse-EU-Central,Beta Banking Group,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,12,0.0189,14,3,1,2
+23-08-2026 04:46,3,Warehouse-EU-Central,Beta Banking Group,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,114,0.0132,7,4,2,3
+23-08-2026 05:46,3,Warehouse-EU-Central,Beta Banking Group,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,85,0.0228,3,5,2,3
+23-08-2026 06:46,4,Warehouse-EU-Central,Beta Banking Group,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,104,0.0241,7,6,3,4
+23-08-2026 07:46,9,Warehouse-EU-Central,Beta Banking Group,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,150,0.0558,5,11,7,9
+23-08-2026 08:46,4,Warehouse-EU-Central,Beta Banking Group,NetApp FAS8700,Fan Assembly FAS8700,X-5302A,Fan,Low,75,74,0.068,3,4,3,4
+23-08-2026 09:46,3,Warehouse-EU-Central,Gamma Telco Systems,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,80,0.012,14,4,2,3
+23-08-2026 10:46,2,Warehouse-EU-Central,Gamma Telco Systems,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,35,0.0179,3,3,1,2
+23-08-2026 11:46,2,Warehouse-EU-Central,Gamma Telco Systems,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,13,0.0374,14,1,1,2
+23-08-2026 12:46,7,Warehouse-EU-Central,Gamma Telco Systems,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,84,0.0535,3,9,5,7
+23-08-2026 13:46,10,Warehouse-EU-Central,Gamma Telco Systems,HPE Alletra 9000 Storage,Storage Enclosure Fan,Q9H79A,Fan,Low,80,132,0.0722,7,17,8,10
+23-08-2026 14:46,4,Warehouse-EU-Central,Gamma Telco Systems,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,132,0.0187,2,4,3,4
+23-08-2026 15:46,2,Warehouse-EU-Central,Gamma Telco Systems,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,31,0.0384,3,4,1,2
+23-08-2026 16:46,2,Warehouse-EU-Central,Gamma Telco Systems,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,67,0.0171,14,3,1,2
+23-08-2026 17:46,3,Warehouse-EU-Central,Gamma Telco Systems,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,119,0.0137,5,4,2,3
+23-08-2026 18:46,2,Warehouse-EU-Central,Gamma Telco Systems,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,35,0.0122,3,2,1,2
+23-08-2026 19:46,2,Warehouse-EU-Central,Gamma Telco Systems,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,29,0.0242,3,4,1,2
+23-08-2026 20:46,7,Warehouse-EU-Central,Gamma Telco Systems,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,130,0.0615,5,7,5,7
+23-08-2026 21:46,3,Warehouse-EU-Central,Delta Retailers,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,60,0.0402,7,3,2,3
+23-08-2026 22:46,2,Warehouse-EU-Central,Delta Retailers,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,78,0.0211,3,2,1,2
+23-08-2026 23:46,3,Warehouse-EU-Central,Delta Retailers,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,83,0.0303,7,6,2,3
+24-08-2026 00:46,2,Warehouse-EU-Central,Delta Retailers,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,113,0.0091,5,2,1,2
+24-08-2026 01:46,2,Warehouse-EU-Central,Delta Retailers,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,16,0.0344,2,4,1,2
+24-08-2026 02:46,2,Warehouse-EU-Central,Delta Retailers,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,15,0.0145,5,2,1,2
+24-08-2026 03:46,13,Warehouse-EU-Central,Delta Retailers,HPE Alletra 9000 Storage,Storage Enclosure Fan,Q9H79A,Fan,Low,80,130,0.0763,14,19,10,13
+24-08-2026 04:46,14,Warehouse-EU-Central,Delta Retailers,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,121,0.0769,7,17,11,14
+24-08-2026 05:46,2,Warehouse-EU-Central,Delta Retailers,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,51,0.0159,5,4,1,2
+24-08-2026 06:46,3,Warehouse-EU-Central,Delta Retailers,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,112,0.023,14,3,2,3
+24-08-2026 07:46,7,Warehouse-EU-Central,Delta Retailers,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,92,0.0393,2,9,5,7
+24-08-2026 08:46,2,Warehouse-EU-Central,Delta Retailers,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,23,0.0231,3,3,1,2
+24-08-2026 09:46,4,Warehouse-EU-Central,Delta Retailers,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,123,0.0256,2,6,3,4
+24-08-2026 10:46,4,Warehouse-APAC-SG,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,71,0.0463,3,4,3,4
+24-08-2026 11:46,2,Warehouse-APAC-SG,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,33,0.021,3,3,1,2
+24-08-2026 12:46,2,Warehouse-APAC-SG,Alpha Cloud Corp,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,40,0.0285,3,4,1,2
+24-08-2026 13:46,5,Warehouse-APAC-SG,Alpha Cloud Corp,HPE Alletra 9000 Storage,Storage Enclosure Fan,Q9H79A,Fan,Low,80,72,0.0565,7,8,4,5
+24-08-2026 14:46,3,Warehouse-APAC-SG,Alpha Cloud Corp,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,140,0.0123,3,4,2,3
+24-08-2026 15:46,8,Warehouse-APAC-SG,Alpha Cloud Corp,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,97,0.0884,14,7,6,8
+24-08-2026 16:46,5,Warehouse-APAC-SG,Alpha Cloud Corp,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,86,0.0421,14,7,4,5
+24-08-2026 17:46,4,Warehouse-APAC-SG,Alpha Cloud Corp,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,149,0.0165,7,4,3,4
+24-08-2026 18:46,2,Warehouse-APAC-SG,Alpha Cloud Corp,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,71,0.0113,14,3,1,2
+24-08-2026 19:46,2,Warehouse-APAC-SG,Alpha Cloud Corp,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,21,0.0188,5,3,1,2
+24-08-2026 20:46,2,Warehouse-APAC-SG,Alpha Cloud Corp,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,42,0.0184,14,2,1,2
+24-08-2026 21:46,3,Warehouse-APAC-SG,Alpha Cloud Corp,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,122,0.0157,2,5,2,3
+24-08-2026 22:46,4,Warehouse-APAC-SG,Alpha Cloud Corp,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,46,0.0522,7,6,3,4
+24-08-2026 23:46,3,Warehouse-APAC-SG,Beta Banking Group,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,30,0.0388,5,5,2,3
+25-08-2026 00:46,2,Warehouse-APAC-SG,Beta Banking Group,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,91,0.0092,7,1,1,2
+25-08-2026 01:46,7,Warehouse-APAC-SG,Beta Banking Group,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,70,0.0568,5,10,5,7
+25-08-2026 02:46,4,Warehouse-APAC-SG,Beta Banking Group,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,52,0.0472,5,3,3,4
+25-08-2026 03:46,2,Warehouse-APAC-SG,Beta Banking Group,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,85,0.0138,5,3,1,2
+25-08-2026 04:46,2,Warehouse-APAC-SG,Beta Banking Group,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,30,0.014,14,2,1,2
+25-08-2026 05:46,5,Warehouse-APAC-SG,Beta Banking Group,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,137,0.0394,14,7,4,5
+25-08-2026 06:46,4,Warehouse-APAC-SG,Beta Banking Group,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,127,0.0167,5,7,3,4
+25-08-2026 07:46,3,Warehouse-APAC-SG,Beta Banking Group,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,98,0.0223,14,6,2,3
+25-08-2026 08:46,7,Warehouse-APAC-SG,Beta Banking Group,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,74,0.0534,7,7,5,7
+25-08-2026 09:46,3,Warehouse-APAC-SG,Beta Banking Group,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,133,0.0152,2,5,2,3
+25-08-2026 10:46,4,Warehouse-APAC-SG,Gamma Telco Systems,HPE ProLiant DL380 Gen11,Smart Array P408i-a Controller,804331-B21,Controller,High,350,80,0.0365,2,7,3,4
+25-08-2026 11:46,2,Warehouse-APAC-SG,Gamma Telco Systems,HPE ProLiant DL380 Gen11,Power Supply 800W Flex Slot,865414-B21,PSU,High,450,22,0.0192,14,3,1,2
+25-08-2026 12:46,2,Warehouse-APAC-SG,Gamma Telco Systems,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,68,0.0089,14,2,1,2
+25-08-2026 13:46,3,Warehouse-APAC-SG,Gamma Telco Systems,HPE Alletra 9000 Storage,Storage Enclosure Fan,Q9H79A,Fan,Low,80,20,0.0492,5,3,2,3
+25-08-2026 14:46,7,Warehouse-APAC-SG,Gamma Telco Systems,HPE Alletra 9000 Storage,Lithium-Ion Battery Backup,R4W02A,Battery Unit,High,310,43,0.0876,2,7,5,7
+25-08-2026 15:46,3,Warehouse-APAC-SG,Gamma Telco Systems,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,54,0.0456,3,4,2,3
+25-08-2026 16:46,4,Warehouse-APAC-SG,Gamma Telco Systems,HPE Alletra 9000 Storage,Alletra Controller Node,Q9H83A,Controller,High,4500,145,0.0121,14,7,3,4
+25-08-2026 17:46,2,Warehouse-APAC-SG,Gamma Telco Systems,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,39,0.0158,7,1,1,2
+25-08-2026 18:46,3,Warehouse-APAC-SG,Gamma Telco Systems,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,111,0.0183,14,4,2,3
+25-08-2026 19:46,2,Warehouse-APAC-SG,Gamma Telco Systems,NetApp AFF A400,AFF A400 Controller Module,X-1143A-R6,Controller,High,6200,77,0.0135,14,4,1,2
+25-08-2026 20:46,3,Warehouse-APAC-SG,Gamma Telco Systems,NetApp FAS8700,Fan Assembly FAS8700,X-5302A,Fan,Low,75,37,0.0488,3,6,2,3
+25-08-2026 21:46,3,Warehouse-APAC-SG,Gamma Telco Systems,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,93,0.0206,14,3,2,3
+25-08-2026 22:46,3,Warehouse-APAC-SG,Gamma Telco Systems,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,87,0.0199,7,2,2,3
+25-08-2026 23:46,5,Warehouse-APAC-SG,Gamma Telco Systems,NetApp FAS8700,10TB SATA 7.2K HDD,X357A-R6,Storage Drive,Medium,450,87,0.0634,7,7,4,5
+26-08-2026 00:46,5,Warehouse-APAC-SG,Delta Retailers,HPE ProLiant DL380 Gen11,Chassis Cooling Fan Module,867111-B21,Fan,Low,45,104,0.0434,14,7,4,5
+26-08-2026 01:46,3,Warehouse-APAC-SG,Delta Retailers,HPE ProLiant DL380 Gen11,16GB 1Rx8 DDR5-4800 DIMM,P43322-B21,Memory,Low,180,116,0.0097,2,5,2,3
+26-08-2026 02:46,10,Warehouse-APAC-SG,Delta Retailers,HPE Alletra 9000 Storage,Storage Enclosure Fan,Q9H79A,Fan,Low,80,123,0.0514,7,15,8,10
+26-08-2026 03:46,8,Warehouse-APAC-SG,Delta Retailers,HPE Alletra 9000 Storage,1.92TB NVMe SSD SFF,R4V52A,Storage Drive,Medium,1200,104,0.0505,14,10,6,8
+26-08-2026 04:46,4,Warehouse-APAC-SG,Delta Retailers,NetApp AFF A400,Dual Port 25GbE Cluster Card,X1139A-R6,Network Card,Medium,850,126,0.0186,2,7,3,4
+26-08-2026 05:46,2,Warehouse-APAC-SG,Delta Retailers,NetApp AFF A400,3.8TB NVMe SSD NVMe-OFC,X317A-R6,Storage Drive,Medium,2200,15,0.0372,2,2,1,2
+26-08-2026 06:46,3,Warehouse-APAC-SG,Delta Retailers,NetApp AFF A400,Power Supply 1600W AC,X511A-R6,PSU,High,550,62,0.0226,2,5,2,3
+26-08-2026 07:46,2,Warehouse-APAC-SG,Delta Retailers,NetApp FAS8700,FAS8700 IOXM Module,X-91140A,Controller Component,Low,1500,47,0.0242,14,2,1,2
+26-08-2026 08:46,2,Warehouse-APAC-SG,Delta Retailers,NetApp FAS8700,12Gb SAS Host Bus Adapter,X1132A-R6,Network Card,Medium,600,43,0.0194,14,4,1,2
